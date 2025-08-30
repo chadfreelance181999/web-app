@@ -1,40 +1,36 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/pages/api-reference/create-next-app).
+Hello Zeniark Team,
 
-## Getting Started
+So for the documentation of the "Quiz app".
 
-First, run the development server:
+Just use "npm run dev" to run the local host.
+http://localhost:3000
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+Data for the Questions:
+http://localhost:3000/api/questions
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Vercel Link (Published it on my personal vercel account for checking purposes):
+https://web-app-navy-rho.vercel.app
 
-You can start editing the page by modifying `pages/index.tsx`. The page auto-updates as you edit the file.
+Tech stack:
+-  Next.js (https://nextjs.org/docs/app/getting-started/installation)
+-  Tailwind (https://tailwindcss.com/docs/installation/using-vite)
+-  Next.js environment that supports API Routes.
 
-[API routes](https://nextjs.org/docs/pages/building-your-application/routing/api-routes) can be accessed on [http://localhost:3000/api/hello](http://localhost:3000/api/hello). This endpoint can be edited in `pages/api/hello.ts`.
+Folders Functionality:
+1. Inadd kulang po yung json file under data folder from root.
+2. Just created types folder under src for the typescript of each objects.
+3. Nag add lang po ako ulit ng hooks folder para sa "useQuiz.ts" nandito po mga functionality kopo to manipulate data functionality for questions, steps and fetching process.
+   - So basically eto po yung folder to sa pag change and fetch ng value po.
+4. For lib folder naman po is fetching po ng quiz questions galing po sa endpoint ng array objects.
+5. for pages/api/questions.ts eto lang po yung API route handler ko to show the json file po for my local.
+6. Components kopo is "Steps" file lang po para sa Quiz app.
+7. Just compile it po sa index.tsx for rendering process on Home localhost po.
 
-The `pages/api` directory is mapped to `/api/*`. Files in this directory are treated as [API routes](https://nextjs.org/docs/pages/building-your-application/routing/api-routes) instead of React pages.
+You just need to install this library incase of error on running it.
+@heroicons/react/24/solid
 
-This project uses [`next/font`](https://nextjs.org/docs/pages/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Note/s:
+1. Dina po ako gumawa ng Tailwind custom Global classes po dahil dynamic naman po yung mga data para ma shorten kunalang din po time ng development.
 
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn-pages-router) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/pages/building-your-application/deploying) for more details.
+2. Sorry po dikuna nagawa yung sa "Node.js" server or mag "Express" po sana ko sa pag render ng data.
+     - Kakauwi ko lang po kase galing bulacan and may lakad po ako bukas baka po di ako umabot sa oras kung magset papo ako ng Server side data.
