@@ -34,3 +34,4 @@ Note/s:
 
 2. Sorry po dikuna nagawa yung sa "Node.js" server or mag "Express" po sana ko sa pag render ng data.
      - Kakauwi ko lang po kase galing bulacan and may lakad po ako bukas baka po di ako umabot sa oras kung magset papo ako ng Server side data.
+3. Diko narin po na apply responsive for tailwind like adding the breakpoints for sm, md, lg and xl.
